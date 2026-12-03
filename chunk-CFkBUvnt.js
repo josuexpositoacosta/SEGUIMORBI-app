@@ -1,0 +1,1 @@
+import{kr as n$1}from"./main-7VZR7CIT.js";var n=()=>{if(n$1!==void 0)return n$1.Capacitor};export{n as t};
