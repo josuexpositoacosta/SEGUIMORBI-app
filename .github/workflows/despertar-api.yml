@@ -1,0 +1,23 @@
+name: Despertar la API de la demo
+
+# El servidor gratuito de Render se duerme tras 15 minutos sin uso y tarda ~1 minuto en despertar.
+# Esta tarea lo llama cada 10 minutos en horario de oficina de América (lunes a viernes, de 7:00 a 19:00 en Lima,
+# Kingston y Bogotá; 8:00 a 20:00 en Cuba) para que la demo abra al momento.
+# Antes de una demo fuera de ese horario: pestaña Actions → «Despertar la API de la demo» → Run workflow.
+on:
+  schedule:
+    - cron: '*/10 12-23 * * 1-5'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  despertar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Llamar a la API
+        run: |
+          curl -fsS --retry 3 --retry-delay 20 --max-time 120 -o /dev/null \
+            -w "La API respondió %{http_code} en %{time_total} s\n" \
+            https://seguimorbi-api.onrender.com/api/v1/configuracion/institucion
