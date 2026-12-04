@@ -1,0 +1,1 @@
+import{Ir as n$1}from"./main-2LSWLY6Y.js";var n=()=>{if(n$1!==void 0)return n$1.Capacitor};export{n as t};
