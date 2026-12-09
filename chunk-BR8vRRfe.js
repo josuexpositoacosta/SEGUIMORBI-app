@@ -1,1 +1,0 @@
-function e(r){return(r??``).normalize(`NFD`).replace(/[̀-ͯ]/g,``).toLowerCase().trim()}export{e as t};
