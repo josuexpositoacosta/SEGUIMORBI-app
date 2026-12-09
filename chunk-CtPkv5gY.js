@@ -1,0 +1,1 @@
+import{t as j}from"./chunk-BqFCcDyF.js";import{Zn as m,hn as Ye}from"./main-DXMN7HKI.js";function u(i,a){return m(Ye).queryParamMap.pipe(j()).subscribe(m=>{let r=m.get(i);r!==null&&a(r)})}export{u as t};

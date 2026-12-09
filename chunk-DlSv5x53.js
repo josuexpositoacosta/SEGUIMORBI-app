@@ -1,1 +1,0 @@
-import{t as j}from"./chunk-Be61T3uQ.js";import{Zn as m,hn as Ye}from"./main-TPUILRSG.js";function u(i,a){return m(Ye).queryParamMap.pipe(j()).subscribe(m=>{let r=m.get(i);r!==null&&a(r)})}export{u as t};

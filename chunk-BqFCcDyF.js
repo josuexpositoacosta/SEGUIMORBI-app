@@ -1,0 +1,1 @@
+import{Gn as je,Rn as hi,Zn as m,pt as $}from"./main-DXMN7HKI.js";function j(t){t||(t=m(je));let s=new $(e=>{if(t.destroyed){e.next();return}return t.onDestroy(e.next.bind(e))});return e=>e.pipe(hi(s))}export{j as t};
